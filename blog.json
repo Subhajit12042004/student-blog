@@ -1,0 +1,16 @@
+[
+  {
+    "title": "Top 10 HTML Tags Every Beginner Must Know",
+    "author": "Subhajit",
+    "date": "2025-09-30",
+    "content": "HTML is the backbone of every website. Here are 10 must-know tags...",
+    "url": "student.html"
+  },
+  {
+    "title": "CSS Tricks to Make Your Website Pop",
+    "author": "Riya",
+    "date": "2025-09-28",
+    "content": "Learn amazing CSS tips like Flexbox, Grid, and Animations...",
+    "url": "css-tricks.html"
+  }
+]

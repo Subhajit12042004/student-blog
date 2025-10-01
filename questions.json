@@ -1,0 +1,60 @@
+{
+  "html": [
+    {"question":"What does HTML stand for?","options":["Hyper Trainer Marking Language","Hyper Text Markup Language","Hyper Text Marketing Language","Hyper Tool Multi Language"],"answer":1,"explanation":"HTML stands for Hyper Text Markup Language, used to structure web pages."},
+    {"question":"Which tag is used to create a hyperlink?","options":["<link>","<a>","<href>","<hyper>"],"answer":1,"explanation":"The <a> tag defines a hyperlink in HTML."},
+    {"question":"Which attribute provides alternative text for an image?","options":["alt","title","src","desc"],"answer":0,"explanation":"The 'alt' attribute specifies alternative text for images, shown if the image cannot load."},
+    {"question":"Which element is used for the largest heading?","options":["<h1>","<head>","<heading>","<h6>"],"answer":0,"explanation":"<h1> is the largest heading tag in HTML."},
+    {"question":"Which tag is used for a table row?","options":["<td>","<tr>","<th>","<table>"],"answer":1,"explanation":"<tr> defines a row in an HTML table."},
+    {"question":"Which element is used for unordered lists?","options":["<ul>","<ol>","<li>","<list>"],"answer":0,"explanation":"<ul> defines an unordered list."},
+    {"question":"Which element is used for ordered lists?","options":["<ol>","<ul>","<li>","<list>"],"answer":0,"explanation":"<ol> defines an ordered list (numbered)."},
+    {"question":"Which tag is used to define a table header?","options":["<th>","<td>","<tr>","<thead>"],"answer":0,"explanation":"<th> defines a header cell in a table row."},
+    {"question":"Which attribute specifies the URL in a link?","options":["href","src","link","url"],"answer":0,"explanation":"The href attribute specifies the URL of the link."},
+    {"question":"Which element defines a paragraph?","options":["<p>","<para>","<paragraph>","<text>"],"answer":0,"explanation":"<p> defines a paragraph in HTML."},
+    {"question":"Which tag is used for inserting an image?","options":["<img>","<image>","<picture>","<src>"],"answer":0,"explanation":"<img> tag is used to display images."},
+    {"question":"Which element is used to create a form?","options":["<form>","<input>","<fieldset>","<submit>"],"answer":0,"explanation":"<form> element defines a form for user input."},
+    {"question":"Which input type allows multiple lines of text?","options":["text","textarea","input","multitext"],"answer":1,"explanation":"<textarea> allows multiple lines of text input."},
+    {"question":"Which tag is used for the page title?","options":["<title>","<head>","<h1>","<header>"],"answer":0,"explanation":"<title> defines the title shown in the browser tab."},
+    {"question":"Which tag is used for metadata?","options":["<meta>","<head>","<info>","<data>"],"answer":0,"explanation":"<meta> provides metadata about the HTML document."},
+    {"question":"Which element defines the footer of a page?","options":["<footer>","<bottom>","<end>","<section>"],"answer":0,"explanation":"<footer> defines the footer section of a document."}
+  ],
+
+  "css": [
+    {"question":"Which property changes text color?","options":["color","font-color","text-color","fg-color"],"answer":0,"explanation":"The 'color' property sets the color of text."},
+    {"question":"How do you select an element with id 'header'?","options":["#header",".header","header","*header"],"answer":0,"explanation":"Use #id to select an element by its id in CSS."},
+    {"question":"Which property controls spacing between lines?","options":["line-height","letter-spacing","word-spacing","text-spacing"],"answer":0,"explanation":"line-height controls the space between lines of text."},
+    {"question":"How do you remove bullets from a list?","options":["list-style:none","bullet:none","text-decoration:none","list-decoration:none"],"answer":0,"explanation":"list-style:none removes bullets from lists."},
+    {"question":"Which property makes text bold?","options":["text-weight","font-style","font-weight","text-style"],"answer":2,"explanation":"font-weight:bold makes text bold."},
+    {"question":"How do you change the background color?","options":["bgcolor","background-color","background","color-bg"],"answer":1,"explanation":"background-color sets the background color of an element."},
+    {"question":"Which property controls element width?","options":["width","size","element-width","w"],"answer":0,"explanation":"width sets the width of an element."},
+    {"question":"How do you apply CSS to multiple classes?","options":[".class1, .class2",".class1.class2","#class1, #class2",".class1 + .class2"],"answer":0,"explanation":"Use a comma to apply styles to multiple classes."},
+    {"question":"Which property aligns text horizontally?","options":["text-align","align","horizontal-align","justify"],"answer":0,"explanation":"text-align can be left, center, or right."},
+    {"question":"Which property sets element's height?","options":["height","h","element-height","line-height"],"answer":0,"explanation":"height defines the height of an element."},
+    {"question":"Which property changes font size?","options":["font-size","text-size","size","font-style"],"answer":0,"explanation":"font-size sets the size of text."},
+    {"question":"Which property controls space inside an element?","options":["padding","margin","spacing","border"],"answer":0,"explanation":"padding adds space inside the element around content."},
+    {"question":"Which property controls space outside an element?","options":["margin","padding","gap","border"],"answer":0,"explanation":"margin adds space outside the element."},
+    {"question":"Which unit is relative to font-size?","options":["em","px","%","pt"],"answer":0,"explanation":"1em equals the current font-size."},
+    {"question":"Which pseudo-class selects hover state?","options":[":hover",":active",":focus",":select"],"answer":0,"explanation":":hover applies styles when mouse hovers."},
+    {"question":"Which property controls element border?","options":["border","outline","frame","edge"],"answer":0,"explanation":"border defines the border of an element."},
+    {"question":"Which property rounds corners?","options":["border-radius","border-round","corner-radius","radius"],"answer":0,"explanation":"border-radius rounds the corners of an element."}
+  ],
+
+  "js": [
+    {"question":"Which symbol is used for single-line comments?","options":["//","<!--","#","**"],"answer":0,"explanation":"// is used for single-line comments in JavaScript."},
+    {"question":"Which method logs output to console?","options":["console.log()","print()","log.console()","console.print()"],"answer":0,"explanation":"console.log() prints messages to the browser console."},
+    {"question":"Which keyword declares block-scoped variable?","options":["var","let","constVar","constant"],"answer":1,"explanation":"let declares a block-scoped variable."},
+    {"question":"What is output of typeof null?","options":["null","object","undefined","number"],"answer":1,"explanation":"typeof null returns 'object' due to legacy JavaScript behavior."},
+    {"question":"How do you declare a function?","options":["function myFunction() {}","def myFunction() {}","func myFunction() {}","create myFunction() {}"],"answer":0,"explanation":"function keyword is used to declare a function in JS."},
+    {"question":"Which event occurs when user clicks an element?","options":["onclick","onhover","onchange","onpress"],"answer":0,"explanation":"onclick triggers when an element is clicked."},
+    {"question":"Which operator is for strict equality?","options":["===","==","=","!=="],"answer":0,"explanation":"=== compares value and type strictly."},
+    {"question":"Which keyword creates a constant?","options":["const","let","var","constant"],"answer":0,"explanation":"const declares a constant variable."},
+    {"question":"Which method converts string to number?","options":["parseInt()","Number()","Both","None"],"answer":2,"explanation":"Both parseInt() and Number() can convert strings to numbers."},
+    {"question":"Which method adds element at the end of array?","options":["push()","pop()","shift()","unshift()"],"answer":0,"explanation":"push() adds element to the end of array."},
+    {"question":"Which method removes last element from array?","options":["pop()","push()","shift()","unshift()"],"answer":0,"explanation":"pop() removes the last element from array."},
+    {"question":"Which object represents the web page?","options":["document","window","page","html"],"answer":0,"explanation":"document represents the HTML content of the page."},
+    {"question":"Which method selects element by id?","options":["getElementById()","getElementByClassName()","querySelectorAll()","querySelector()"],"answer":0,"explanation":"getElementById() selects a single element by id."},
+    {"question":"Which method adds event listener?","options":["addEventListener()","onEvent()","attachEvent()","listenEvent()"],"answer":0,"explanation":"addEventListener() attaches events to elements."},
+    {"question":"Which keyword exits a loop?","options":["break","stop","exit","return"],"answer":0,"explanation":"break exits a loop immediately."},
+    {"question":"Which keyword continues to next loop iteration?","options":["continue","next","skip","loop"],"answer":0,"explanation":"continue skips current iteration and goes to next."},
+    {"question":"Which method removes whitespace from string ends?","options":["trim()","strip()","cut()","slice()"],"answer":0,"explanation":"trim() removes whitespace from both ends of a string."}
+  ]
+}

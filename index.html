@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Quiz</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <!-- Top Bar -->
+<div id="top-bar">
+  <!-- Category Buttons -->
+  <div id="category-select">
+    <button class="category-btn" data-category="html"><i class="fas fa-code"></i> HTML</button>
+    <button class="category-btn" data-category="css"><i class="fas fa-paint-brush"></i> CSS</button>
+    <button class="category-btn" data-category="js"><i class="fab fa-js-square"></i> JavaScript</button>
+
+    <!-- ✅ ADD BLOG BUTTON HERE -->
+    <a href="blog.html" class="blog-link"><i class="fas fa-blog"></i> Blog</a>
+  </div>
+
+    <!-- Dark Mode Toggle -->
+    <div id="mode-toggle">
+      <button id="toggle-mode">🌙 Dark Mode</button>
+    </div>
+  </div>
+
+  <!-- Header -->
+<header>
+  <h1>Welcome to Quiz App</h1>
+  <p id="category-display">Select a category to start your quiz</p>
+</header>
+
+  <!-- Quiz Screen -->
+  <div id="quiz" class="hidden">
+    <div id="progress-container">
+      <div id="progress-bar"></div>
+    </div>
+    <div id="timer">Time Left: <span id="time">15</span>s</div>
+    <div id="question" class="fade"></div>
+    <ul id="options"></ul>
+    <div class="navigation">
+      <button id="prev" disabled>Previous</button>
+      <button id="next">Next</button>
+      <button id="submit" style="display:none;">Submit</button>
+    </div>
+  </div>
+
+  <!-- Score Popup -->
+  <div id="score-popup" class="hidden">
+    <h2>🎯 Your Score</h2>
+    <p id="score-text"></p>
+    <p id="badge-text"></p>
+    <button id="review-btn">Review Quiz</button>
+    <button id="home-btn">🏠 Home</button>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Dark Mode Toggle
+    const toggleBtn = document.getElementById('toggle-mode');
+    toggleBtn.addEventListener('click', () => {
+      document.body.classList.toggle('dark-mode');
+    });
+
+    // Category selection
+    const categoryButtons = document.querySelectorAll('.category-btn');
+    categoryButtons.forEach(btn => {
+      btn.addEventListener('click', () => {
+        const category = btn.dataset.category;
+        document.getElementById('start-screen').classList.add('hidden');
+        document.getElementById('quiz').classList.remove('hidden');
+        startQuiz(category); // call your function to load quiz
+      });
+    });
+  </script>
+</body>
+</html>

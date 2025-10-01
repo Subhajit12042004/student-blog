@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Review</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="review-container-wrapper">
+    <h2 style="text-align:center; margin-top:20px;">📖 Quiz Review</h2>
+    <div id="review-container" style="max-width:700px; margin:auto; padding:20px;"></div>
+    <div style="text-align:center; margin:20px;">
+      <p id="review-badge" style="font-size:1.2em;"></p>
+      <button onclick="goHome()">🏠 Back to Home</button>
+    </div>
+  </div>
+
+  <script>
+    const reviewContainer = document.getElementById("review-container");
+    const reviewBadge = document.getElementById("review-badge");
+
+    const { quizData, selectedAnswers } = JSON.parse(localStorage.getItem("quizResults") || "{}") || { quizData: [], selectedAnswers: [] };
+
+    let score = 0;
+
+    quizData.forEach((q, idx) => {
+      const userAns = selectedAnswers[idx];
+      const correctAns = q.answer;
+
+      if(userAns === correctAns) score++;
+
+      const div = document.createElement("div");
+      div.classList.add("review-item");
+      div.style.background="#f7f9fb";
+      div.style.padding="12px 16px";
+      div.style.marginBottom="12px";
+      div.style.borderRadius="8px";
+
+      div.innerHTML = `
+        <p><strong>${idx+1}. ${q.question}</strong></p>
+        <p>Your Answer: <span style="color:${userAns===correctAns?'green':(userAns===null?'gray':'red')}">
+          ${userAns!==null?q.options[userAns]:"Not Answered"}
+        </span></p>
+        <p>Correct Answer: <span style="color:green">${q.options[correctAns]}</span></p>
+        <p><em>Explanation: ${q.explanation}</em></p>
+      `;
+      reviewContainer.appendChild(div);
+    });
+
+    // Show Badge
+    const percent = (score/quizData.length)*100;
+    if(percent===100) reviewBadge.textContent="🏅 Perfect Score!";
+    else if(percent>=70) reviewBadge.textContent="🎖 Great Job!";
+    else if(percent>=40) reviewBadge.textContent="👍 Keep Practicing!";
+    else reviewBadge.textContent="💪 Don't Give Up!";
+
+    function goHome() {
+      localStorage.removeItem("quizResults");
+      window.location.href="index.html";
+    }
+  </script>
+</body>
+</html>

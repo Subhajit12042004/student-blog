@@ -1,0 +1,19 @@
+{
+  "resources": [
+    {
+      "title": "HTML Cheat Sheet",
+      "type": "PDF",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/HTML"
+    },
+    {
+      "title": "CSS Tricks Guide",
+      "type": "PDF",
+      "link": "https://developer.mozilla.org/en-US/docs/Web/CSS"
+    },
+    {
+      "title": "JavaScript Basics",
+      "type": "Video",
+      "link": "https://www.youtube.com/watch?v=W6NZfCO5SIk"
+    }
+  ]
+}

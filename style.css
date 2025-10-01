@@ -1,0 +1,417 @@
+/* === General Styles === */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f0f4f8;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-height: 100vh;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Dark Mode */
+body.dark-mode {
+  background: #121212;
+  color: #f5f5f5;
+}
+
+/* === Top Bar: Category + Dark Mode Toggle === */
+#top-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+  box-sizing: border-box;
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode #top-bar {
+  background: #1e1e1e;
+}
+
+/* Category Buttons */
+#category-select {
+  display: flex;
+  gap: 12px;
+}
+
+.category-btn {
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 10px 18px;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.category-btn:hover {
+  transform: translateY(-2px);
+  opacity: 0.9;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.category-btn.active {
+  background: linear-gradient(135deg, #357ab7, #4a90e2);
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+body.dark-mode .category-btn {
+  background: linear-gradient(135deg, #1a73e8, #155ab6);
+}
+
+body.dark-mode .category-btn.active {
+  background: linear-gradient(135deg, #155ab6, #1a73e8);
+}
+
+/* Dark Mode Toggle */
+#mode-toggle button {
+  background: #4a90e2;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  cursor: pointer;
+  border: none;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+  transition: background 0.3s, transform 0.2s;
+}
+
+#mode-toggle button:hover {
+  background: #357ab7;
+  transform: scale(1.05);
+}
+
+body.dark-mode #mode-toggle button {
+  background: #ff9800;
+  color: #121212;
+}
+
+body.dark-mode #mode-toggle button:hover {
+  background: #e68900;
+}
+
+/* === Header / Title === */
+h2 {
+  text-align: center;
+  color: #333;
+  margin: 20px 0;
+  font-size: 1.8rem;
+  line-height: 1.4;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.1);
+}
+
+body.dark-mode h2 {
+  color: #fff;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.5);
+}
+
+/* === Quiz Card === */
+#quiz {
+  background: #fff;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.1);
+  border-radius: 20px;
+  padding: 40px 50px;
+  width: 90%;
+  max-width: 650px;
+  transition: background 0.3s, color 0.3s;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+body.dark-mode #quiz {
+  background: #1e1e1e;
+  color: #fff;
+  box-shadow: 0 14px 40px rgba(255, 255, 255, 0.05);
+}
+
+/* === Question & Options === */
+#question {
+  font-size: 24px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+  color: #333;
+}
+
+body.dark-mode #question {
+  color: #f5f5f5;
+  text-shadow: 0 1px 2px rgba(0,0,0,0.4);
+}
+
+#options {
+  list-style: none;
+  padding: 0;
+  margin-bottom: 25px;
+  width: 100%;
+}
+
+#options li {
+  background: #f0f4f8;
+  color: #333;
+  padding: 18px 24px;
+  margin-bottom: 14px;
+  border-radius: 16px;
+  cursor: pointer;
+  border: 1px solid #d1d9e6;
+  font-size: 17px;
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+#options li:hover {
+  background: #e1edff;
+  border-color: #4a90e2;
+  transform: scale(1.03);
+}
+
+#options li.selected {
+  background: #cfe2ff;
+  border-color: #357ab7;
+}
+
+body.dark-mode #options li {
+  background: #2a2a2a;
+  color: #f5f5f5;
+  border-color: #555;
+}
+
+body.dark-mode #options li:hover {
+  background: #3a3a3a;
+  border-color: #4a90e2;
+}
+
+/* === Navigation Buttons === */
+/* === Navigation Buttons Updated === */
+.navigation button {
+  flex: 1;
+  margin: 8px;
+  padding: 14px 28px; /* increased height and width */
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 14px;
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+  color: #fff;
+  cursor: pointer;
+  transition: all 0.3s ease, transform 0.2s;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+}
+
+.navigation button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(0,0,0,0.25);
+  opacity: 0.95;
+}
+
+.navigation button:disabled {
+  background: #a0c4f7;
+  cursor: not-allowed;
+  box-shadow: none;
+  transform: none;
+}
+
+body.dark-mode .navigation button {
+  background: linear-gradient(135deg, #1a73e8, #155ab6);
+}
+
+body.dark-mode .navigation button:disabled {
+  background: #555;
+}
+
+#submit {
+  background: linear-gradient(135deg, #ff9800, #e68900);
+  color: #121212;
+}
+
+#submit:hover {
+  background: linear-gradient(135deg, #e68900, #c76c00);
+}
+
+
+/* === Progress Bar === */
+#progress-container {
+  background: #e0e0e0;
+  border-radius: 10px;
+  height: 12px;
+  margin-bottom: 20px;
+  overflow: hidden;
+  width: 100%;
+}
+
+#progress-bar {
+  background: linear-gradient(90deg, #4a90e2, #357ab7);
+  height: 100%;
+  width: 0%;
+  transition: width 0.5s ease-in-out;
+}
+
+/* === Timer === */
+#timer {
+  font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 20px;
+}
+
+/* === Score Popup === */
+#score-popup {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #fff;
+  padding: 35px 40px;
+  border-radius: 20px;
+  box-shadow: 0 14px 40px rgba(0, 0, 0, 0.2);
+  text-align: center;
+  display: none;
+  width: 90%;
+  max-width: 450px;
+  z-index: 100;
+  transition: background 0.3s, color 0.3s;
+}
+
+body.dark-mode #score-popup {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+#score-popup button {
+  margin: 12px;
+  padding: 14px 26px;
+  background: linear-gradient(135deg, #4a90e2, #357ab7);
+  color: #fff;
+  border-radius: 12px;
+}
+
+#score-popup button:hover {
+  background: linear-gradient(135deg, #357ab7, #2a5aa0);
+}
+
+/* === Review Cards === */
+.review-item {
+  background: #f7f9fb;
+  padding: 18px 24px;
+  margin-bottom: 18px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+  transition: all 0.3s ease;
+}
+
+body.dark-mode .review-item {
+  background: #2a2a2a;
+  color: #fff;
+  box-shadow: 0 6px 20px rgba(255, 255, 255, 0.05);
+}
+
+ /* blog style */
+.blog-header {
+  text-align: center;
+  background: linear-gradient(135deg, #6a11cb, #2575fc);
+  color: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.blog-post {
+  background: white;
+  margin: 20px auto;
+  max-width: 700px;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.blog-post:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+}
+
+.blog-post h2 {
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.meta {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 8px 16px;
+  background: #fff;
+  color: #2575fc;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+
+/* === Blog Link in Top Bar === */
+.blog-link {
+  background: linear-gradient(135deg, #ff9800, #e68900);
+  color: #fff;
+  padding: 10px 18px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: all 0.3s ease;
+}
+
+.blog-link:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  opacity: 0.9;
+}
+
+body.dark-mode .blog-link {
+  background: linear-gradient(135deg, #ffb74d, #ff9800);
+  color: #121212;
+}
+
+body.dark-mode .blog-link:hover {
+  background: linear-gradient(135deg, #ff9800, #e68900);
+}
+
+
+
+
+
+/* === Responsive Design === */
+@media(max-width: 700px){
+  #quiz { padding: 25px 30px; }
+  #question { font-size: 20px; }
+  #options li { font-size: 16px; padding: 14px 20px; }
+  #start-screen button { font-size: 16px; padding: 16px 24px; }
+  .navigation button { padding: 10px; font-size: 14px; }
+  button { font-size: 14px; }
+}
+
+@media(max-width: 500px){
+  #quiz { padding: 20px; }
+  #question { font-size: 18px; }
+  #options li { font-size: 15px; padding: 12px 18px; }
+  #start-screen button { font-size: 15px; padding: 14px 20px; }
+  .navigation button { padding: 8px; font-size: 13px; }
+  button { font-size: 13px; }
+}
